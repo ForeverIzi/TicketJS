@@ -9,7 +9,8 @@ const perfil = parseInt(prompt("Insira seu perfil: \n1 - Cliente \n2 - Atendente
 if (perfil === 1) {
   console.log("Perfil: Cliente");
 } else if (perfil === 2) {
-  console.log("Perfil: Atendente");
+  closeApp = true;
+  console.log("Perfil: inválido. Encerrando...");
 } else {
   closeApp = true;
   console.log("Perfil inválido. Encerrando...");
